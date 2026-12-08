@@ -124,3 +124,5 @@ pinned certificates are saved.
 [Apache-2.0](./LICENSE). Test fixtures derived from
 [frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration)
 (MIT), if any, are credited in `NOTICE`.
+
+Frigate and its logo are trademarks of Frigate, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Frigate, Inc..

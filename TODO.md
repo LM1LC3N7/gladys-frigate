@@ -344,3 +344,7 @@ A test pins every event key against the manifest variables.
 - A first prototype (WebSocket only, Frigate 0.18 only) is kept on the
   branch `archive/v0-prototype` for reference (event mapping, snapshot
   fitting, WebSocket reconnection); it does not follow the v1 architecture.
+
+## Decisions
+
+- 2026-12-08 — Logo: permitted; https://frigate.video/ header logo (/images/logo.svg, copied as is to assets/logo.svg); no brand, press or terms page found on the site; holder read in the footer: © Frigate, Inc.

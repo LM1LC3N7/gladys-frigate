@@ -274,3 +274,5 @@ The connection status at the top of the Configuration tab says what is wrong;
 | A camera added before an update misses features     | The Discover tab shows **Update** on it.                                                                                                          |
 | "Frigate keeps dropping its MQTT connection"        | Another MQTT client uses Frigate's `mqtt.client_id` (`frigate` by default): give each its own. Meanwhile states and scenes miss events.           |
 | Renaming a camera or changing its room fails        | Fixed in 0.3.2: wait one minute after the update, so that the smaller image replaces the stored one, then save again.                             |
+
+Frigate and its logo are trademarks of Frigate, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Frigate, Inc..

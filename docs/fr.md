@@ -295,3 +295,5 @@ passe ni de jeton.
 | Une caméra ajoutée avant une mise à jour n'a pas tout   | L'onglet Découverte affiche **Mettre à jour** à côté d'elle.                                                                                                       |
 | « Frigate perd sans cesse sa connexion MQTT »           | Un autre client MQTT utilise le `mqtt.client_id` de Frigate (`frigate` par défaut) : donnez à chacun le sien. En attendant, états et scènes ratent des événements. |
 | Renommer une caméra ou changer sa pièce échoue          | Corrigé en 0.3.2 : attendez une minute après la mise à jour (la petite image remplace celle enregistrée), puis enregistrez de nouveau.                             |
+
+Frigate et son logo sont des marques de Frigate, Inc.. Cette intégration est non officielle, sans lien avec Frigate, Inc. ni approuvée par Frigate, Inc..

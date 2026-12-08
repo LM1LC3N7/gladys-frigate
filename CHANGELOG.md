@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Cover: the official logo of Frigate (with its trademark notice)
+
 ## [0.3.4] - 2026-11-20
 
 ### Fixed
