@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.3.5] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Frigate (with its trademark notice)
@@ -232,6 +234,7 @@ All notable changes to this project are documented here. The format follows
 - CI runs with a read-only `GITHUB_TOKEN`; the test-only TLS material stays
   out of the Docker build context.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-frigate/compare/v0.3.4...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-frigate/compare/v0.3.5...HEAD
+[0.3.5]: https://github.com/LM1LC3N7/gladys-frigate/compare/v0.3.4...v0.3.5
 [0.3.4]: https://github.com/LM1LC3N7/gladys-frigate/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/LM1LC3N7/gladys-frigate/compare/v0.3.2...v0.3.3

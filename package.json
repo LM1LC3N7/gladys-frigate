@@ -1,6 +1,6 @@
 {
   "name": "gladys-frigate",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "private": true,
   "description": "Frigate NVR integration for Gladys Assistant: cameras, motion, object detection, reviews and scene triggers.",
   "type": "module",
